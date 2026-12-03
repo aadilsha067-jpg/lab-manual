@@ -46,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0242-valid-anagram) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
