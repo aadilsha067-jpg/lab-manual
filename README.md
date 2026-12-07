@@ -29,10 +29,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0412-fizz-buzz) |
 | [1396-design-underground-system](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1396-design-underground-system) |
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0412-fizz-buzz) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Geometry
 |  |
@@ -54,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1757-recyclable-and-low-fat-products) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
