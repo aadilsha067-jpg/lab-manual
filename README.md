@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0012-integer-to-roman) |
 | [0242-valid-anagram](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0242-valid-anagram) |
 | [0705-design-hashset](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0705-design-hashset) |
 | [1396-design-underground-system](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1396-design-underground-system) |
@@ -29,12 +30,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0006-zigzag-conversion) |
+| [0012-integer-to-roman](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0012-integer-to-roman) |
 | [0242-valid-anagram](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0412-fizz-buzz) |
 | [1396-design-underground-system](https://github.com/aadilsha067-jpg/lab-manual/tree/master/1396-design-underground-system) |
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0012-integer-to-roman) |
 | [0231-power-of-two](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/aadilsha067-jpg/lab-manual/tree/master/0412-fizz-buzz) |
